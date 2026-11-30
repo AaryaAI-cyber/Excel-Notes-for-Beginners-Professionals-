@@ -38,9 +38,9 @@
 > **Status key:** `✅ Published` means the module is live on `main`. `⏳ Scheduled` means it is queued in the daily publishing pipeline.
 
 <!-- PROGRESS:START -->
-**Publishing progress:** `███░░░░░░░░░░░░░░░░░` **6 / 35 modules** (17%)
+**Publishing progress:** `████░░░░░░░░░░░░░░░░` **7 / 35 modules** (20%)
 
-**Next automated publish:** Module 07 - Date and Time Functions - 21:30 local time
+**Next automated publish:** Module 08 - Math and Statistical Functions - 21:30 local time
 <!-- PROGRESS:END -->
 
 | Module # | Folder | Topic & Core Skills | Status |
@@ -51,7 +51,7 @@
 | 04 | [04_logical_functions](04_logical_functions/README.md) | IF, IFS, AND, OR, NOT, SWITCH, nested logic, conditional counting and summing | ✅ Published |
 | 05 | [05_lookup_functions](05_lookup_functions/README.md) | VLOOKUP, HLOOKUP, INDEX-MATCH, XLOOKUP, approximate match, two-way lookups, error-safe lookups | ✅ Published |
 | 06 | [06_text_functions](06_text_functions/README.md) | TRIM, CLEAN, LEFT, RIGHT, MID, FIND, SEARCH, SUBSTITUTE, TEXTJOIN, text cleaning | ✅ Published |
-| 07 | `07_date_and_time_functions` | Date serials, EDATE, EOMONTH, DATEDIF, NETWORKDAYS, WORKDAY, time calculations | ⏳ Scheduled |
+| 07 | [07_date_and_time_functions](07_date_and_time_functions/README.md) | Date serials, EDATE, EOMONTH, DATEDIF, NETWORKDAYS, WORKDAY, time calculations | ✅ Published |
 | 08 | `08_math_and_statistical_functions` | SUMIFS, COUNTIFS, AVERAGEIFS, SUMPRODUCT, MAXIFS, MINIFS, rounding, ranking | ⏳ Scheduled |
 | 09 | `09_dynamic_arrays` | Spill ranges, FILTER, SORT, SORTBY, UNIQUE, SEQUENCE, array aggregation | ⏳ Scheduled |
 | 10 | `10_let_lambda_and_array_shaping` | LET, LAMBDA, MAP, REDUCE, SCAN, BYROW, TEXTSPLIT, VSTACK, TAKE, GROUPBY | ⏳ Scheduled |
