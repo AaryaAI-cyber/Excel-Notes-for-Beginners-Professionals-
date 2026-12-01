@@ -38,9 +38,9 @@
 > **Status key:** `✅ Published` means the module is live on `main`. `⏳ Scheduled` means it is queued in the daily publishing pipeline.
 
 <!-- PROGRESS:START -->
-**Publishing progress:** `████░░░░░░░░░░░░░░░░` **7 / 35 modules** (20%)
+**Publishing progress:** `█████░░░░░░░░░░░░░░░` **8 / 35 modules** (23%)
 
-**Next automated publish:** Module 08 - Math and Statistical Functions - 21:30 local time
+**Next automated publish:** Module 09 - Dynamic Arrays - 21:30 local time
 <!-- PROGRESS:END -->
 
 | Module # | Folder | Topic & Core Skills | Status |
@@ -52,7 +52,7 @@
 | 05 | [05_lookup_functions](05_lookup_functions/README.md) | VLOOKUP, HLOOKUP, INDEX-MATCH, XLOOKUP, approximate match, two-way lookups, error-safe lookups | ✅ Published |
 | 06 | [06_text_functions](06_text_functions/README.md) | TRIM, CLEAN, LEFT, RIGHT, MID, FIND, SEARCH, SUBSTITUTE, TEXTJOIN, text cleaning | ✅ Published |
 | 07 | [07_date_and_time_functions](07_date_and_time_functions/README.md) | Date serials, EDATE, EOMONTH, DATEDIF, NETWORKDAYS, WORKDAY, time calculations | ✅ Published |
-| 08 | `08_math_and_statistical_functions` | SUMIFS, COUNTIFS, AVERAGEIFS, SUMPRODUCT, MAXIFS, MINIFS, rounding, ranking | ⏳ Scheduled |
+| 08 | [08_math_and_statistical_functions](08_math_and_statistical_functions/README.md) | SUMIFS, COUNTIFS, AVERAGEIFS, SUMPRODUCT, MAXIFS, MINIFS, rounding, ranking | ✅ Published |
 | 09 | `09_dynamic_arrays` | Spill ranges, FILTER, SORT, SORTBY, UNIQUE, SEQUENCE, array aggregation | ⏳ Scheduled |
 | 10 | `10_let_lambda_and_array_shaping` | LET, LAMBDA, MAP, REDUCE, SCAN, BYROW, TEXTSPLIT, VSTACK, TAKE, GROUPBY | ⏳ Scheduled |
 | 11 | `11_error_handling` | Error types, IFERROR, IFNA, AGGREGATE, root-cause fixes, robust models | ⏳ Scheduled |
