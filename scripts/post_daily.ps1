@@ -220,17 +220,26 @@ function Test-Lesson {
     }
 
     $localPathPattern = '(?i)([a-z]:\\|/Users/|/home/|file:///|C:/Users)'
-    $mojibakePattern  = '(?i)(\u00C3.|\u00C2.|\u00E2\u20AC|dY[^\s])'
+    $mojibakePattern  = '(?i)(\u00C3.|\u00C2.|\u00E2\u20AC|\uFFFD)'
     $linkPattern      = '(?<!!)\[[^\]]*\]\(([^)\s#]+)'
     $imagePattern     = '!\[[^\]]*\]\(([^)\s]+)'
 
     # Check every Markdown file in the module, including nested docs such as
     # images/screenshots/README.md. Each link resolves from the folder that
     # contains its file, not from the module root.
+    $strictUtf8 = New-Object System.Text.UTF8Encoding($false, $true)
     $markdownFiles = @(Get-ChildItem -LiteralPath $Dir.FullName -Filter '*.md' -Recurse -File)
     foreach ($markdown in $markdownFiles) {
-        $text = [System.IO.File]::ReadAllText($markdown.FullName, [System.Text.Encoding]::UTF8)
         $relative = $markdown.FullName.Substring($Dir.FullName.Length).TrimStart('\')
+        $bytes = [System.IO.File]::ReadAllBytes($markdown.FullName)
+        try {
+            $null = $strictUtf8.GetString($bytes)
+        }
+        catch {
+            $problems.Add("Invalid UTF-8 encoding in $relative")
+            continue
+        }
+        $text = [System.IO.File]::ReadAllText($markdown.FullName, [System.Text.Encoding]::UTF8)
 
         if ($text -match $localPathPattern) {
             $problems.Add("Local or sandbox path found in $relative")
