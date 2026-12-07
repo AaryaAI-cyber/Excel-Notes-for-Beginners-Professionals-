@@ -38,9 +38,9 @@
 > **Status key:** `✅ Published` means the module is live on `main`. `⏳ Scheduled` means it is queued in the daily publishing pipeline.
 
 <!-- PROGRESS:START -->
-**Publishing progress:** `█████░░░░░░░░░░░░░░░` **9 / 35 modules** (26%)
+**Publishing progress:** `██████░░░░░░░░░░░░░░` **10 / 35 modules** (29%)
 
-**Next automated publish:** Module 10 - LET, LAMBDA and Array Shaping - 21:30 local time
+**Next automated publish:** Module 11 - Error Handling - 21:30 local time
 <!-- PROGRESS:END -->
 
 | Module # | Folder | Topic & Core Skills | Status |
@@ -54,7 +54,7 @@
 | 07 | [07_date_and_time_functions](07_date_and_time_functions/README.md) | Date serials, EDATE, EOMONTH, DATEDIF, NETWORKDAYS, WORKDAY, time calculations | ✅ Published |
 | 08 | [08_math_and_statistical_functions](08_math_and_statistical_functions/README.md) | SUMIFS, COUNTIFS, AVERAGEIFS, SUMPRODUCT, MAXIFS, MINIFS, rounding, ranking | ✅ Published |
 | 09 | [09_dynamic_arrays](09_dynamic_arrays/README.md) | Spill ranges, FILTER, SORT, SORTBY, UNIQUE, SEQUENCE, array aggregation | ✅ Published |
-| 10 | `10_let_lambda_and_array_shaping` | LET, LAMBDA, MAP, REDUCE, SCAN, BYROW, TEXTSPLIT, VSTACK, TAKE, GROUPBY | ⏳ Scheduled |
+| 10 | [10_let_lambda_and_array_shaping](10_let_lambda_and_array_shaping/README.md) | LET, LAMBDA, MAP, REDUCE, SCAN, BYROW, TEXTSPLIT, VSTACK, TAKE, GROUPBY | ✅ Published |
 | 11 | `11_error_handling` | Error types, IFERROR, IFNA, AGGREGATE, root-cause fixes, robust models | ⏳ Scheduled |
 | 12 | `12_data_cleaning_and_validation` | Text, number and date cleanup, duplicates, blanks, data validation, quality checks | ⏳ Scheduled |
 | 13 | `13_sorting_filtering_and_tables` | Safe sorting, filters, advanced filters, Excel Tables, structured references, SUBTOTAL | ⏳ Scheduled |
