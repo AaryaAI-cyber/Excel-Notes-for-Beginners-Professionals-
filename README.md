@@ -38,9 +38,9 @@
 > **Status key:** `✅ Published` means the module is live on `main`. `⏳ Scheduled` means it is queued in the daily publishing pipeline.
 
 <!-- PROGRESS:START -->
-**Publishing progress:** `███████░░░░░░░░░░░░░` **13 / 35 modules** (37%)
+**Publishing progress:** `████████░░░░░░░░░░░░` **14 / 35 modules** (40%)
 
-**Next automated publish:** Module 14 - Conditional Formatting - 21:30 local time
+**Next automated publish:** Module 15 - Pivot Tables, Slicers and Timelines - 21:30 local time
 <!-- PROGRESS:END -->
 
 | Module # | Folder | Topic & Core Skills | Status |
@@ -58,7 +58,7 @@
 | 11 | [11_error_handling](11_error_handling/README.md) | Error types, IFERROR, IFNA, AGGREGATE, root-cause fixes, robust models | ✅ Published |
 | 12 | [12_data_cleaning_and_validation](12_data_cleaning_and_validation/README.md) | Text, number and date cleanup, duplicates, blanks, data validation, quality checks | ✅ Published |
 | 13 | [13_sorting_filtering_and_tables](13_sorting_filtering_and_tables/README.md) | Safe sorting, filters, advanced filters, Excel Tables, structured references, SUBTOTAL | ✅ Published |
-| 14 | `14_conditional_formatting` | Built-in rules, colour scales, data bars, icon sets, formula-driven formatting, rule management | ⏳ Scheduled |
+| 14 | [14_conditional_formatting](14_conditional_formatting/README.md) | Built-in rules, colour scales, data bars, icon sets, formula-driven formatting, rule management | ✅ Published |
 | 15 | `15_pivot_tables_slicers_timelines` | PivotTable design, value calculations, grouping, slicers, timelines, refresh | ⏳ Scheduled |
 | 16 | `16_charts_and_graphs` | Chart selection, formatting, trendlines, combo charts, financial and quality charts | ⏳ Scheduled |
 | 17 | `17_dashboard_design` | Audience-first layout, data and calculation layers, KPI design, interactivity, testing | ⏳ Scheduled |
