@@ -38,9 +38,9 @@
 > **Status key:** `✅ Published` means the module is live on `main`. `⏳ Scheduled` means it is queued in the daily publishing pipeline.
 
 <!-- PROGRESS:START -->
-**Publishing progress:** `█████████░░░░░░░░░░░` **15 / 35 modules** (43%)
+**Publishing progress:** `█████████░░░░░░░░░░░` **16 / 35 modules** (46%)
 
-**Next automated publish:** Module 16 - Charts and Graphs - 21:30 local time
+**Next automated publish:** Module 17 - Dashboard Design - 21:30 local time
 <!-- PROGRESS:END -->
 
 | Module # | Folder | Topic & Core Skills | Status |
@@ -60,7 +60,7 @@
 | 13 | [13_sorting_filtering_and_tables](13_sorting_filtering_and_tables/README.md) | Safe sorting, filters, advanced filters, Excel Tables, structured references, SUBTOTAL | ✅ Published |
 | 14 | [14_conditional_formatting](14_conditional_formatting/README.md) | Built-in rules, colour scales, data bars, icon sets, formula-driven formatting, rule management | ✅ Published |
 | 15 | [15_pivot_tables_slicers_timelines](15_pivot_tables_slicers_timelines/README.md) | PivotTable design, value calculations, grouping, slicers, timelines, refresh | ✅ Published |
-| 16 | `16_charts_and_graphs` | Chart selection, formatting, trendlines, combo charts, financial and quality charts | ⏳ Scheduled |
+| 16 | [16_charts_and_graphs](16_charts_and_graphs/README.md) | Chart selection, formatting, trendlines, combo charts, financial and quality charts | ✅ Published |
 | 17 | `17_dashboard_design` | Audience-first layout, data and calculation layers, KPI design, interactivity, testing | ⏳ Scheduled |
 | 18 | `18_power_query` | Get data, clean and transform, merge and append, reshape, load and refresh, M code | ⏳ Scheduled |
 | 19 | `19_power_pivot_data_model_and_dax` | Relationships, measures, CALCULATE, time intelligence, model design, when to move to Power BI | ⏳ Scheduled |
