@@ -38,9 +38,9 @@
 > **Status key:** `✅ Published` means the module is live on `main`. `⏳ Scheduled` means it is queued in the daily publishing pipeline.
 
 <!-- PROGRESS:START -->
-**Publishing progress:** `██████████░░░░░░░░░░` **17 / 35 modules** (49%)
+**Publishing progress:** `██████████░░░░░░░░░░` **18 / 35 modules** (51%)
 
-**Next automated publish:** Module 18 - Power Query - 21:30 local time
+**Next automated publish:** Module 19 - Power Pivot, Data Model and DAX - 21:30 local time
 <!-- PROGRESS:END -->
 
 | Module # | Folder | Topic & Core Skills | Status |
@@ -62,7 +62,7 @@
 | 15 | [15_pivot_tables_slicers_timelines](15_pivot_tables_slicers_timelines/README.md) | PivotTable design, value calculations, grouping, slicers, timelines, refresh | ✅ Published |
 | 16 | [16_charts_and_graphs](16_charts_and_graphs/README.md) | Chart selection, formatting, trendlines, combo charts, financial and quality charts | ✅ Published |
 | 17 | [17_dashboard_design](17_dashboard_design/README.md) | Audience-first layout, data and calculation layers, KPI design, interactivity, testing | ✅ Published |
-| 18 | `18_power_query` | Get data, clean and transform, merge and append, reshape, load and refresh, M code | ⏳ Scheduled |
+| 18 | [18_power_query](18_power_query/README.md) | Get data, clean and transform, merge and append, reshape, load and refresh, M code | ✅ Published |
 | 19 | `19_power_pivot_data_model_and_dax` | Relationships, measures, CALCULATE, time intelligence, model design, when to move to Power BI | ⏳ Scheduled |
 | 20 | `20_what_if_analysis_tools` | Goal Seek, Scenario Manager, data tables, Solver, Forecast Sheet, sensitivity analysis | ⏳ Scheduled |
 | 21 | `21_statistics_in_excel` | Descriptive statistics, correlation, regression, t-tests, ANOVA, forecasting | ⏳ Scheduled |
