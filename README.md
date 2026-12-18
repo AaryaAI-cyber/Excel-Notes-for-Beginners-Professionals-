@@ -38,9 +38,9 @@
 > **Status key:** `✅ Published` means the module is live on `main`. `⏳ Scheduled` means it is queued in the daily publishing pipeline.
 
 <!-- PROGRESS:START -->
-**Publishing progress:** `███████████░░░░░░░░░` **19 / 35 modules** (54%)
+**Publishing progress:** `███████████░░░░░░░░░` **20 / 35 modules** (57%)
 
-**Next automated publish:** Module 20 - What-If Analysis Tools - 21:30 local time
+**Next automated publish:** Module 21 - Statistics in Excel - 21:30 local time
 <!-- PROGRESS:END -->
 
 | Module # | Folder | Topic & Core Skills | Status |
@@ -64,7 +64,7 @@
 | 17 | [17_dashboard_design](17_dashboard_design/README.md) | Audience-first layout, data and calculation layers, KPI design, interactivity, testing | ✅ Published |
 | 18 | [18_power_query](18_power_query/README.md) | Get data, clean and transform, merge and append, reshape, load and refresh, M code | ✅ Published |
 | 19 | [19_power_pivot_data_model_and_dax](19_power_pivot_data_model_and_dax/README.md) | Relationships, measures, CALCULATE, time intelligence, model design, when to move to Power BI | ✅ Published |
-| 20 | `20_what_if_analysis_tools` | Goal Seek, Scenario Manager, data tables, Solver, Forecast Sheet, sensitivity analysis | ⏳ Scheduled |
+| 20 | [20_what_if_analysis_tools](20_what_if_analysis_tools/README.md) | Goal Seek, Scenario Manager, data tables, Solver, Forecast Sheet, sensitivity analysis | ✅ Published |
 | 21 | `21_statistics_in_excel` | Descriptive statistics, correlation, regression, t-tests, ANOVA, forecasting | ⏳ Scheduled |
 | 22 | `22_financial_functions_and_models` | PMT, NPV, IRR, loan schedules, DCF, budgeting, variance analysis, depreciation | ⏳ Scheduled |
 | 23 | `23_business_analytics_cases` | Sales, marketing, inventory, HR and finance cases with formulas and decisions | ⏳ Scheduled |
