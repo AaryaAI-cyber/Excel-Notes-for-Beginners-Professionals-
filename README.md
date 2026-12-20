@@ -38,9 +38,9 @@
 > **Status key:** `✅ Published` means the module is live on `main`. `⏳ Scheduled` means it is queued in the daily publishing pipeline.
 
 <!-- PROGRESS:START -->
-**Publishing progress:** `████████████░░░░░░░░` **21 / 35 modules** (60%)
+**Publishing progress:** `█████████████░░░░░░░` **22 / 35 modules** (63%)
 
-**Next automated publish:** Module 22 - Financial Functions and Models - 21:30 local time
+**Next automated publish:** Module 23 - Business Analytics Cases - 21:30 local time
 <!-- PROGRESS:END -->
 
 | Module # | Folder | Topic & Core Skills | Status |
@@ -66,7 +66,7 @@
 | 19 | [19_power_pivot_data_model_and_dax](19_power_pivot_data_model_and_dax/README.md) | Relationships, measures, CALCULATE, time intelligence, model design, when to move to Power BI | ✅ Published |
 | 20 | [20_what_if_analysis_tools](20_what_if_analysis_tools/README.md) | Goal Seek, Scenario Manager, data tables, Solver, Forecast Sheet, sensitivity analysis | ✅ Published |
 | 21 | [21_statistics_in_excel](21_statistics_in_excel/README.md) | Descriptive statistics, correlation, regression, t-tests, ANOVA, forecasting | ✅ Published |
-| 22 | `22_financial_functions_and_models` | PMT, NPV, IRR, loan schedules, DCF, budgeting, variance analysis, depreciation | ⏳ Scheduled |
+| 22 | [22_financial_functions_and_models](22_financial_functions_and_models/README.md) | PMT, NPV, IRR, loan schedules, DCF, budgeting, variance analysis, depreciation | ✅ Published |
 | 23 | `23_business_analytics_cases` | Sales, marketing, inventory, HR and finance cases with formulas and decisions | ⏳ Scheduled |
 | 24 | `24_research_and_survey_analysis` | Survey design, cleaning, Likert scales, NPS, crosstabs, margin of error, reporting | ⏳ Scheduled |
 | 25 | `25_excel_for_software_engineers_and_testers` | Test trackers, CSV and JSON import, APIs with Power Query, dataset comparison | ⏳ Scheduled |
