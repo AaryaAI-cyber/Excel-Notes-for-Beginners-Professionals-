@@ -38,9 +38,9 @@
 > **Status key:** `✅ Published` means the module is live on `main`. `⏳ Scheduled` means it is queued in the daily publishing pipeline.
 
 <!-- PROGRESS:START -->
-**Publishing progress:** `█████████████░░░░░░░` **23 / 35 modules** (66%)
+**Publishing progress:** `██████████████░░░░░░` **24 / 35 modules** (69%)
 
-**Next automated publish:** Module 24 - Research and Survey Analysis - 21:30 local time
+**Next automated publish:** Module 25 - Excel for Software Engineers and Testers - 21:30 local time
 <!-- PROGRESS:END -->
 
 | Module # | Folder | Topic & Core Skills | Status |
@@ -68,7 +68,7 @@
 | 21 | [21_statistics_in_excel](21_statistics_in_excel/README.md) | Descriptive statistics, correlation, regression, t-tests, ANOVA, forecasting | ✅ Published |
 | 22 | [22_financial_functions_and_models](22_financial_functions_and_models/README.md) | PMT, NPV, IRR, loan schedules, DCF, budgeting, variance analysis, depreciation | ✅ Published |
 | 23 | [23_business_analytics_cases](23_business_analytics_cases/README.md) | Sales, marketing, inventory, HR and finance cases with formulas and decisions | ✅ Published |
-| 24 | `24_research_and_survey_analysis` | Survey design, cleaning, Likert scales, NPS, crosstabs, margin of error, reporting | ⏳ Scheduled |
+| 24 | [24_research_and_survey_analysis](24_research_and_survey_analysis/README.md) | Survey design, cleaning, Likert scales, NPS, crosstabs, margin of error, reporting | ✅ Published |
 | 25 | `25_excel_for_software_engineers_and_testers` | Test trackers, CSV and JSON import, APIs with Power Query, dataset comparison | ⏳ Scheduled |
 | 26 | `26_macros_and_vba` | Macro recorder, VBA structure, loops, error handling, reusable automation | ⏳ Scheduled |
 | 27 | `27_python_in_excel_and_office_scripts` | Python cells, xl() data, pandas and statistics, Office Scripts, tool selection | ⏳ Scheduled |
