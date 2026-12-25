@@ -38,9 +38,9 @@
 > **Status key:** `✅ Published` means the module is live on `main`. `⏳ Scheduled` means it is queued in the daily publishing pipeline.
 
 <!-- PROGRESS:START -->
-**Publishing progress:** `███████████████░░░░░` **26 / 35 modules** (74%)
+**Publishing progress:** `███████████████░░░░░` **27 / 35 modules** (77%)
 
-**Next automated publish:** Module 27 - Python in Excel and Office Scripts - 21:30 local time
+**Next automated publish:** Module 28 - Collaboration, Sharing, Protection and Security - 21:30 local time
 <!-- PROGRESS:END -->
 
 | Module # | Folder | Topic & Core Skills | Status |
@@ -71,7 +71,7 @@
 | 24 | [24_research_and_survey_analysis](24_research_and_survey_analysis/README.md) | Survey design, cleaning, Likert scales, NPS, crosstabs, margin of error, reporting | ✅ Published |
 | 25 | [25_excel_for_software_engineers_and_testers](25_excel_for_software_engineers_and_testers/README.md) | Test trackers, CSV and JSON import, APIs with Power Query, dataset comparison | ✅ Published |
 | 26 | [26_macros_and_vba](26_macros_and_vba/README.md) | Macro recorder, VBA structure, loops, error handling, reusable automation | ✅ Published |
-| 27 | `27_python_in_excel_and_office_scripts` | Python cells, xl() data, pandas and statistics, Office Scripts, tool selection | ⏳ Scheduled |
+| 27 | [27_python_in_excel_and_office_scripts](27_python_in_excel_and_office_scripts/README.md) | Python cells, xl() data, pandas and statistics, Office Scripts, tool selection | ✅ Published |
 | 28 | `28_collaboration_sharing_protection_and_security` | Co-authoring, comments, sheet and workbook protection, sharing, masking, security | ⏳ Scheduled |
 | 29 | `29_performance_and_auditing` | Bottleneck diagnosis, formula optimization, file size, audit tools, model checks | ⏳ Scheduled |
 | 30 | `30_ai_in_excel` | Copilot and Claude workflows, prompt design, seven verification checks, privacy, limits | ⏳ Scheduled |
