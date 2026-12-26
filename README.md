@@ -38,9 +38,9 @@
 > **Status key:** `✅ Published` means the module is live on `main`. `⏳ Scheduled` means it is queued in the daily publishing pipeline.
 
 <!-- PROGRESS:START -->
-**Publishing progress:** `███████████████░░░░░` **27 / 35 modules** (77%)
+**Publishing progress:** `████████████████░░░░` **28 / 35 modules** (80%)
 
-**Next automated publish:** Module 28 - Collaboration, Sharing, Protection and Security - 21:30 local time
+**Next automated publish:** Module 29 - Performance and Auditing - 21:30 local time
 <!-- PROGRESS:END -->
 
 | Module # | Folder | Topic & Core Skills | Status |
@@ -72,7 +72,7 @@
 | 25 | [25_excel_for_software_engineers_and_testers](25_excel_for_software_engineers_and_testers/README.md) | Test trackers, CSV and JSON import, APIs with Power Query, dataset comparison | ✅ Published |
 | 26 | [26_macros_and_vba](26_macros_and_vba/README.md) | Macro recorder, VBA structure, loops, error handling, reusable automation | ✅ Published |
 | 27 | [27_python_in_excel_and_office_scripts](27_python_in_excel_and_office_scripts/README.md) | Python cells, xl() data, pandas and statistics, Office Scripts, tool selection | ✅ Published |
-| 28 | `28_collaboration_sharing_protection_and_security` | Co-authoring, comments, sheet and workbook protection, sharing, masking, security | ⏳ Scheduled |
+| 28 | [28_collaboration_sharing_protection_and_security](28_collaboration_sharing_protection_and_security/README.md) | Co-authoring, comments, sheet and workbook protection, sharing, masking, security | ✅ Published |
 | 29 | `29_performance_and_auditing` | Bottleneck diagnosis, formula optimization, file size, audit tools, model checks | ⏳ Scheduled |
 | 30 | `30_ai_in_excel` | Copilot and Claude workflows, prompt design, seven verification checks, privacy, limits | ⏳ Scheduled |
 | 31 | `31_excel_for_managers_and_ceos` | KPI selection, five-minute workbook review, decision frameworks, executive dashboards | ⏳ Scheduled |
